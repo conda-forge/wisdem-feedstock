@@ -43,7 +43,7 @@ requirements:
         - meson
         - ninja
         - numpy
-        - pkg-config
+        - pkgconf
         - wheel
         - python-build
   host:
