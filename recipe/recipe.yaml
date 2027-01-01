@@ -1,5 +1,5 @@
 context:
-  version: "4.3.0"
+  version: "4.4.0"
   name: wisdem
   build: 0
   mpi: ${{ mpi or 'nompi' }}
@@ -15,7 +15,7 @@ package:
 source:
   url: https://github.com/NLRWindSystems/WISDEM/archive/v${{ version }}.tar.gz
   # openssl sha256 WISDEM-version.tar.gz
-  sha256: 29446c9ddf7e68b2d569c4b8f2795149907f47c514ea7c796f2e6178f217ca48
+  sha256: fb833bc20c7ee367f00913645838f6f2e2bdce94a7b5d45e2b77c24dd3b04a02
   #patches:
   #    - py311.patch
 
@@ -43,7 +43,7 @@ requirements:
         - meson
         - ninja
         - numpy
-        - pkg-config
+        - pkgconf
         - wheel
         - python-build
   host:
